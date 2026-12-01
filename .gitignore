@@ -1,0 +1,37 @@
+# Python virtual environments
+.venv/
+.venv_gpu/
+.venv_gpu_old/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp/
+tmp/
+
+# Large datasets
+datasets/
+
+# Large processed data
+data_processed/*.npy
